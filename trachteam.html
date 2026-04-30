@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сбор мусора - присоединись к проекту</title>
+    
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #e8f5e9;
+            color: #333;
+        }
+        
+        header {
+            background-color: #388e3c;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+        
+        header h1 {
+            margin: 0;
+        }
+        
+        .main-content, .register-section {
+            margin: 20px;
+            padding: 20px;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+        
+        .main-content h2, .register-section h2 {
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+        
+        .main-content p {
+            font-size: 16px;
+            line-height: 1.6;
+        }
+        
+        input[type="text"], input[type="email"], input[type="password"] {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        
+        button {
+            padding: 10px 20px;
+            background-color: #388e3c;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        
+        button:hover {
+            background-color: #2c6f2f;
+        }
+        
+        .action-buttons {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 20px;
+        }
+        
+        .action-buttons button {
+            width: 48%;
+        }
+        
+        .card {
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            margin: 10px;
+            padding: 15px;
+            text-align: center;
+            flex-basis: 30%;
+            transition: transform 0.2s ease-in-out;
+        }
+        
+        .card:hover {
+            transform: scale(1.05);
+        }
+        
+        .cards-container {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+        }
+        
+        .card h3 {
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+        
+        .card p {
+            font-size: 14px;
+        }
+        
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Присоединись команде сбора мусора</h1>
+    <p>Помоги спасти планету, делая мир чище!</p>
+</header>
+
+<div class="main-content">
+    <h2>Как мы можем помочь?</h2>
+    <p>Наш проект направлен на организацию волонтёрских акций по очистке районов, парков, лесов и других природных территорий от мусора. Мы нуждаемся в людях, готовых работать с нами ради общей цели - сделать мир чище!</p>
+    
+    <div class="cards-container">
+        <div class="card">
+            <h3>Регистрация участников</h3>
+            <p>Зарегистрируйтесь, чтобы стать частью команды. </p>
+            <button onclick="document.getElementById('register-form').scrollIntoView();">Зарегистрироваться</button>
+        </div>
+        
+        <div class="card">
+            <h3>Как помочь?</h3>
+            <p>Узнайте, как вы можете внести свой вклад в этот проект.</p>
+            <button onclick="window.location.href='howtohelp.html';">Узнать больше</button>
+        </div>
+        
+        <div class="card">
+            <h3>Другие наши проекты</h3>
+            <p>Посмотрите, другие мероприятия и проекты, которые мы проводим.</p>
+            <button onclick="window.location.href='otherprojects.html';">Посмотреть проекты</button>
+        </div>
+    </div>
+</div>
+
+<div class="register-section" id="register-form">
+    <h2>Регистрация участников</h2>
+    <form action="submitregistration.php" method="POST">
+        <label for="username">Имя пользователя:</label>
+        <input type="text" id="username" name="username" required>
+
+        <label for="email">Электронная почта:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="password">Пароль:</label>
+        <input type="password" id="password" name="password" required>
+
+        <button type="submit">Зарегистрироваться</button>
+    </form>
+</div>
+
+<div class="action-buttons">
+    <button onclick="window.location.href='about_us.html';">О проекте</button>
+    <button onclick="window.location.href='contact_us.html';">Контакты</button>
+</div>
+
+</body>
+</html>
